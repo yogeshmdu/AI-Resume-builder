@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "resume-forge-ats"
+version = "1.0.0"
+description = "High-Tech Python Resume ATS & Multi-LLM Career Intelligence Suite"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn>=0.30.0",
+    "pydantic>=2.7.0",
+    "click>=8.1.0",
+    "anyio>=4.4.0",
+]
+
+[project.optional-dependencies]
+full = [
+    "pypdf>=4.0.0",
+    "python-docx>=1.1.0",
+    "reportlab>=4.2.0",
+    "httpx>=0.27.0",
+    "python-multipart>=0.0.9",
+]
+dev = [
+    "pytest>=8.0.0",
+]
+
+[project.scripts]
+resume-ats = "resume_ats.cli:cli"
+
+[tool.setuptools.packages.find]
+include = ["resume_ats*"]

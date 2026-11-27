@@ -1,0 +1,14 @@
+# Core runtime (already installed in your Python environment)
+fastapi>=0.115.0
+uvicorn>=0.30.0
+pydantic>=2.7.0
+click>=8.1.0
+anyio>=4.4.0
+
+# Optional enhanced document/HTTP/test packages (pure-Python fallbacks are built in)
+pypdf>=4.0.0
+python-docx>=1.1.0
+reportlab>=4.2.0
+httpx>=0.27.0
+python-multipart>=0.0.9
+pytest>=8.0.0

@@ -1,0 +1,24 @@
+Senior Python & LLM Backend Engineer - NovaTech AI
+
+Company: NovaTech AI
+
+About the Role:
+We are seeking a Senior Python & LLM Backend Engineer with 4+ years of production experience to design, scale, and optimize our enterprise Generative AI and RAG platform.
+
+Responsibilities:
+- Architect low-latency Python microservices using FastAPI, Pydantic, and Asyncio.
+- Build hybrid retrieval (BM25 + Vector Databases) and multi-provider LLM orchestration pipelines.
+- Instrument services with OpenTelemetry observability, automated testing, and CI/CD.
+- Partner with product teams to optimize LLM cost, latency, and evaluation quality.
+
+Required Qualifications:
+- 4+ years of backend engineering experience in Python.
+- Production experience with FastAPI, REST APIs, PostgreSQL, and Redis.
+- Hands-on expertise with LLMs, RAG, Prompt Engineering, and Vector Databases.
+- Experience containerizing and deploying services with Docker and Kubernetes on AWS.
+- Strong automated testing practices (pytest) and CI/CD pipelines.
+
+Preferred Qualifications:
+- Experience with Gemini API, OpenAI API, or local Ollama serving.
+- Familiarity with PyTorch, Fine-Tuning, or Apache Kafka event streaming.
+- Background in OpenTelemetry observability and security best practices (OAuth2, JWT).
